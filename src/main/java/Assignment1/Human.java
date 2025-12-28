@@ -1,15 +1,20 @@
 package Assignment1;
 
-public class Human {
-    private int age;
-    private String name;
-    private boolean isMale;
+public abstract class Human {
+    protected int age;
+    protected String name;
+    protected boolean isMale;
 
     public Human(int age, String name, boolean isMale) {
         this.age = age;
         this.name = name;
         this.isMale = isMale;
     }
+    public void introduce() {
+        System.out.println("Hi, my name is " + name);
+    }
+    public abstract String getRole();
+
     public int getAge() {
         return age;
     }
@@ -28,10 +33,6 @@ public class Human {
     public void setMale(boolean male) {
         isMale = male;
     }
-    public void introduce() {
-        System.out.println("Hi, my name is " + name);
-    }
-    public String getRole() {
-        return "Human";
-    }
+
+    public abstract void Work();
 }
